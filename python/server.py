@@ -4,6 +4,10 @@ Proxies requests to a local Ollama instance.
 Run: uvicorn server:app --reload --port 8000
 """
 
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import base64
 from pathlib import Path
 from typing import Annotated
@@ -28,6 +32,7 @@ OLLAMA_BASE = "http://localhost:11434"
 VISION_KEYWORDS = (
     "llava", "moondream", "qwen2-vl", "qwen2.5vl",
     "gemma3", "minicpm-v", "bakllava", "llava-phi3", "llava-llama3",
+    "llama3.2-vision", "llama3.2vision",
 )
 
 

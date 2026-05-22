@@ -15,7 +15,6 @@ rust/target/
 rust/Cargo.lock
 
 # Editor
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -23,5 +22,5 @@ rust/Cargo.lock
 Thumbs.db
 
 # Env
-.env
-.env.local
+config.bat
+node_modules
